@@ -21,7 +21,7 @@ Original data on how often people in the Washington, DC (Hagerstown, MD) metro (
 
 ## How it was measured
 
-- Search volumes: Google Ads Keyword Planner monthly search volume for the Washington, DC (Hagerstown, MD) metro (DMA), pulled through the DataForSEO API on 2026-11-23. Google rounds these volumes, so treat small numbers as estimates. Google reports close variants as one number (0 terms here, marked in `same_search_as`); those count once in the totals. Totals count searches, not people.
+- Search volumes: Google Ads Keyword Planner monthly search volume for the Washington, DC (Hagerstown, MD) metro (DMA), pulled through the DataForSEO API on 2026-11-23. Google rounds these volumes, so treat small numbers as estimates. None of these terms are close variants that Google reports as one number. Totals count searches, not people.
 - AI Overview checks: live Google searches from the listed locations through the DataForSEO SERP API. Only complete check runs are included.
 - No individual business other than the publisher is named. No prices are included.
 
